@@ -1,0 +1,170 @@
+    /* ========== SEÇÃO 1: MAPA ========== */
+    .secao-mapa {
+        background: #ffffff;
+        border-radius: 2rem;
+        padding: 1.8rem 2rem 2rem;
+        box-shadow: 0 12px 30px rgba(0, 20, 30, 0.12);
+    }
+
+    .topo-mapa {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 1.6rem;
+        gap: 1rem;
+    }
+
+    .topo-mapa h2 {
+        font-weight: 600;
+        font-size: 1.6rem;
+        color: #0b1a2b;
+        letter-spacing: -0.02em;
+    }
+
+    .legenda {
+        display: flex;
+        gap: 1.4rem;
+        flex-wrap: wrap;
+        background: #f0f4fa;
+        padding: 0.4rem 1.2rem;
+        border-radius: 40px;
+    }
+
+    .legenda-item {
+        display: flex;
+        align-items: center;
+        gap: 0.4rem;
+        font-size: 0.85rem;
+        font-weight: 500;
+        color: #1d2b3a;
+    }
+
+    .ponto {
+        display: inline-block;
+        width: 18px;
+        height: 18px;
+        border-radius: 6px;
+    }
+
+    .ponto.disponivel {
+        background: #2d8f5c;
+    }
+
+    .ponto.indisponivel {
+        background: #c94a4a;
+    }
+
+    .ponto.selecionado {
+        background: #1f6bc0;
+        box-shadow: 0 0 0 2px #fff, 0 0 0 4px #1f6bc0;
+    }
+
+    /* grade */
+    .grade-vagas {
+        display: grid;
+        grid-template-columns: repeat(9, 1fr);
+        gap: 0.6rem;
+        margin: 0.5rem 0 1.2rem;
+    }
+
+    .cell-header {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 600;
+        font-size: 0.9rem;
+        color: #2c4055;
+        height: 2.8rem;
+    }
+
+    .vaga {
+        all: unset;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        aspect-ratio: 1 / 1;
+        background: #eef3f9;
+        border-radius: 12px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        color: #132433;
+        cursor: pointer;
+        transition: 0.12s ease;
+        border: 2px solid transparent;
+        height: 2.8rem;
+        width: 100%;
+    }
+
+    .vaga.disponivel {
+        background: #d7f0e3;
+        border-color: #2d8f5c;
+        color: #0d452b;
+    }
+
+    .vaga.indisponivel {
+        background: #f6d6d6;
+        border-color: #b13e3e;
+        color: #791f1f;
+        cursor: not-allowed;
+        opacity: 0.8;
+    }
+
+    .vaga.selecionado {
+        background: #c6dfff;
+        border-color: #1f6bc0;
+        color: #09396b;
+        box-shadow: 0 0 0 2px #fff, 0 0 0 4px #1f6bc0;
+        transform: scale(0.96);
+    }
+
+    .vaga:not(.indisponivel):hover {
+        transform: scale(1.03);
+        filter: brightness(1.04);
+    }
+
+    .rodape-mapa {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 1.5rem;
+        margin-top: 0.6rem;
+        flex-wrap: wrap;
+    }
+
+    .btn-proximo {
+        background: #1f6bc0;
+        color: white;
+        border: none;
+        padding: 0.6rem 2.2rem;
+        border-radius: 40px;
+        font-weight: 600;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: 0.15s;
+        box-shadow: 0 4px 10px rgba(31, 107, 192, 0.25);
+    }
+
+    .btn-proximo:hover {
+        background: #1558a8;
+        transform: scale(1.02);
+    }
+
+    .btn-proximo:disabled {
+        opacity: 0.4;
+        cursor: not-allowed;
+        transform: none;
+        box-shadow: none;
+    }
+
+    .status-vaga {
+        font-size: 0.95rem;
+        color: #1f3a57;
+        background: #eaf0f7;
+        padding: 0.3rem 1.2rem;
+        border-radius: 30px;
+    }
+
+    .status-vaga strong {
+        color: #0b2b4a;
+    }

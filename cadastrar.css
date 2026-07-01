@@ -1,0 +1,354 @@
+        main {
+                        display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            padding: 2rem 1rem;
+        }
+        
+        .container {
+            max-width: 900px;
+            width: 100%;
+            background: #ffffff;
+            border-radius: 2rem;
+            padding: 2.5rem;
+            box-shadow: 0 12px 30px rgba(0, 20, 30, 0.12);
+        }
+
+        /* ===== SEÇÃO 1: TÍTULO ===== */
+        .secao-titulo {
+            margin-bottom: 2.5rem;
+        }
+
+        .secao-titulo h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: #0b1a2b;
+            letter-spacing: -0.02em;
+            margin-bottom: 0.5rem;
+        }
+
+        .secao-titulo h1::before {
+            content: "📝 ";
+        }
+
+        .secao-titulo .subtitulo {
+            font-size: 1rem;
+            color: #4a637a;
+            font-weight: 500;
+        }
+
+        /* ===== SEÇÃO 2: INFORMAÇÕES (cards) ===== */
+        .secao-informacoes {
+            margin-bottom: 2.5rem;
+        }
+
+        .secao-informacoes h2 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #1f3a57;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #e8eef6;
+        }
+
+        .cards-informacoes {
+            display: flex;
+            gap: 1.2rem;
+            flex-wrap: wrap;
+        }
+
+        .card-info {
+            flex: 1;
+            min-width: 200px;
+            background: #f8fafc;
+            border-radius: 16px;
+            padding: 1.5rem 1.8rem;
+            border-left: 5px solid #1f6bc0;
+            transition: transform 0.15s, box-shadow 0.15s;
+            cursor: pointer;
+        }
+
+        .card-info:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 20, 30, 0.08);
+        }
+
+        .card-info.veiculo {
+            border-left-color: #2d8f5c;
+        }
+
+        .card-info .icone {
+            font-size: 1.8rem;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .card-info .label {
+            font-size: 0.85rem;
+            color: #5b7a96;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+        }
+
+        .card-info .valor {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #0b1a2b;
+            margin-top: 0.2rem;
+        }
+
+        /* ===== SEÇÃO 3: FORMULÁRIOS ===== */
+        .secao-formularios {
+            display: flex;
+            flex-direction: column;
+            gap: 2.5rem;
+        }
+
+        .formulario-bloco h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #1f3a57;
+            margin-bottom: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .formulario-bloco h3::before {
+            content: "●";
+            color: #1f6bc0;
+            font-size: 1.2rem;
+        }
+
+        .formulario-bloco.proprietario h3::before {
+            color: #1f6bc0;
+        }
+
+        .formulario-bloco.veiculo h3::before {
+            color: #2d8f5c;
+        }
+
+        .grid-form {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1rem 1.5rem;
+        }
+
+        .campo {
+            display: flex;
+            flex-direction: column;
+            gap: 0.3rem;
+        }
+
+        .campo label {
+            font-weight: 500;
+            font-size: 0.85rem;
+            color: #2a4058;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+        }
+
+        .campo input,
+        .campo select {
+            padding: 0.7rem 1rem;
+            border: 1.5px solid #d8e2ee;
+            border-radius: 12px;
+            font-size: 0.95rem;
+            background: #f9fcff;
+            transition: 0.15s;
+            font-family: inherit;
+            color: #0b1a2b;
+        }
+
+        .campo input:focus,
+        .campo select:focus {
+            border-color: #1f6bc0;
+            outline: none;
+            background: white;
+            box-shadow: 0 0 0 3px rgba(31, 107, 192, 0.1);
+        }
+
+        .campo select {
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%234a637a' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 1rem center;
+            padding-right: 2.5rem;
+        }
+
+        .campo input::placeholder {
+            color: #a0b6cf;
+        }
+
+        /* ===== SEÇÃO 4: BOTÃO CADASTRAR ===== */
+        .secao-acoes {
+            margin-top: 2.5rem;
+            padding-top: 2rem;
+            border-top: 2px solid #e8eef6;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .btn-cadastrar {
+            background: #1f6bc0;
+            color: white;
+            border: none;
+            padding: 0.9rem 3.5rem;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: 0.15s;
+            box-shadow: 0 4px 15px rgba(31, 107, 192, 0.25);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-cadastrar:hover {
+            background: #1558a8;
+            transform: scale(1.02);
+            box-shadow: 0 6px 20px rgba(31, 107, 192, 0.35);
+        }
+
+        .btn-cadastrar:active {
+            transform: scale(0.98);
+        }
+
+        /* ===== POPUP ===== */
+        .popup-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.25);
+            backdrop-filter: blur(3px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 999;
+        }
+
+        .popup-overlay.ativo {
+            display: flex;
+        }
+
+        .popup-box {
+            background: white;
+            padding: 2.5rem 3rem;
+            border-radius: 2.5rem;
+            max-width: 420px;
+            text-align: center;
+            box-shadow: 0 30px 50px rgba(0, 0, 0, 0.2);
+            animation: popIn 0.25s ease;
+        }
+
+        .popup-box .icone-popup {
+            font-size: 3.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .popup-box h3 {
+            font-size: 1.8rem;
+            color: #0b2b4a;
+            margin-bottom: 0.5rem;
+        }
+
+        .popup-box p {
+            color: #2f4a66;
+            margin-bottom: 1.5rem;
+            font-size: 1rem;
+        }
+
+        .popup-box button {
+            background: #1f6bc0;
+            border: none;
+            color: white;
+            padding: 0.6rem 2.5rem;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.15s;
+        }
+
+        .popup-box button:hover {
+            background: #1558a8;
+            transform: scale(1.02);
+        }
+
+        @keyframes popIn {
+            0% {
+                transform: scale(0.9);
+                opacity: 0;
+            }
+
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        /* ===== RESPONSIVO ===== */
+        @media (max-width: 768px) {
+            .container {
+                padding: 1.5rem;
+            }
+
+            .secao-titulo h1 {
+                font-size: 1.8rem;
+            }
+
+            .cards-informacoes {
+                flex-direction: column;
+            }
+
+            .card-info {
+                min-width: unset;
+            }
+
+            .grid-form {
+                grid-template-columns: 1fr;
+                gap: 0.8rem;
+            }
+
+            .secao-acoes {
+                justify-content: center;
+            }
+
+            .btn-cadastrar {
+                width: 100%;
+                justify-content: center;
+                padding: 0.9rem 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 1rem;
+                border-radius: 1.5rem;
+            }
+
+            .secao-titulo h1 {
+                font-size: 1.5rem;
+            }
+
+            .campo input,
+            .campo select {
+                padding: 0.6rem 0.8rem;
+                font-size: 0.9rem;
+            }
+
+            .popup-box {
+                padding: 2rem 1.5rem;
+                margin: 0 1rem;
+            }
+
+            .popup-box h3 {
+                font-size: 1.4rem;
+            }
+        }
+

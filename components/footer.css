@@ -1,0 +1,14 @@
+footer {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    height: 13vh;
+    background: linear-gradient(180deg, #303eb1, #151853);
+
+}
+
+footer span {
+    font-size: 1.2em;
+    font-weight: bold;
+    padding-bottom: 8px;
+}

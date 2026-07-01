@@ -1,0 +1,39 @@
+main {
+    display: flex;
+    flex-direction: column;
+}
+
+    /* Responsivo */
+    @media (max-width: 650px) {
+
+        .secao-mapa,
+        .secao-registro {
+            padding: 1.2rem;
+        }
+
+        .grade-vagas {
+            gap: 0.3rem;
+        }
+
+        .vaga,
+        .cell-header {
+            font-size: 0.7rem;
+            height: 2.2rem;
+        }
+
+        .topo-mapa {
+            flex-direction: column;
+            align-items: stretch;
+        }
+
+        .legenda {
+            justify-content: center;
+        }
+    }
+
+    @media (max-width: 450px) {
+        .vaga {
+            font-size: 0.6rem;
+            height: 1.8rem;
+        }
+    }

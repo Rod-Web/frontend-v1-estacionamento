@@ -1,0 +1,231 @@
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 4px;
+}
+
+.container {
+                max-width: 900px;
+                    width: 100%;
+                    background: #ffffff;
+                    border-radius: 2rem;
+                    padding: 2rem 2.5rem;
+                    box-shadow: 0 12px 30px rgba(0, 20, 30, 0.12);
+}
+
+        /* Título principal */
+        .titulo-principal {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #0b1a2b;
+            margin-bottom: 2rem;
+            letter-spacing: -0.02em;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .titulo-principal::before {
+            content: "📋";
+            font-size: 1.8rem;
+        }
+
+        /* Seções de registros */
+        .secao-registros {
+            margin-bottom: 2.5rem;
+        }
+
+        .secao-registros:last-child {
+            margin-bottom: 0;
+        }
+
+        .secao-titulo {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #1f3a57;
+            margin-bottom: 1.2rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #e8eef6;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .secao-titulo .badge {
+            background: #d0dcec;
+            color: #1f3a57;
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 0.15rem 0.7rem;
+            border-radius: 20px;
+            margin-left: 0.3rem;
+        }
+
+        /* Lista de registros */
+        .lista-registros {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+
+        .item-registro {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 0.8rem 1.2rem;
+            background: #f8fafc;
+            border-radius: 12px;
+            transition: background 0.15s;
+            border-left: 4px solid transparent;
+        }
+
+        .item-registro:hover {
+            background: #f0f4fa;
+        }
+
+        .item-registro.aberto {
+            border-left-color: #2d8f5c;
+        }
+
+        .item-registro.encerrado {
+            border-left-color: #c94a4a;
+            opacity: 0.8;
+        }
+
+        .vaga-nome {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: #0b1a2b;
+            min-width: 50px;
+            font-family: 'Inter', monospace;
+        }
+
+        .detalhes-registro {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            flex-wrap: wrap;
+            flex: 1;
+        }
+
+        .data-hora {
+            font-size: 0.9rem;
+            color: #4a637a;
+            font-feature-settings: "tnum";
+        }
+
+        .data-hora .separador {
+            margin: 0 0.5rem;
+            color: #b0c4d8;
+        }
+
+        .status-badge {
+            font-size: 0.7rem;
+            font-weight: 600;
+            padding: 0.2rem 0.8rem;
+            border-radius: 20px;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+        }
+
+        .status-badge.aberto {
+            background: #d7f0e3;
+            color: #0d452b;
+        }
+
+        .status-badge.encerrado {
+            background: #f6d6d6;
+            color: #791f1f;
+        }
+
+        .icone-veiculo {
+            font-size: 1rem;
+            color: #5b7a96;
+            margin-left: auto;
+            opacity: 0.6;
+        }
+
+        /* Divisória entre seções */
+        .divisoria {
+            border: none;
+            border-top: 2px dashed #dce4ee;
+            margin: 2rem 0;
+        }
+
+        /* Botão voltar (opcional) */
+        .btn-voltar {
+            margin-top: 2rem;
+            background: transparent;
+            color: #1f3a57;
+            border: 2px solid #cbd8e9;
+            padding: 0.7rem 2.2rem;
+            border-radius: 40px;
+            font-weight: 500;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.15s;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-voltar:hover {
+            background: #eef4fb;
+            border-color: #a0b6cf;
+        }
+
+        /* Responsivo */
+        @media (max-width: 650px) {
+            .container {
+                padding: 1.5rem 1.2rem;
+            }
+
+            .titulo-principal {
+                font-size: 1.6rem;
+            }
+
+            .item-registro {
+                flex-wrap: wrap;
+                padding: 0.8rem 1rem;
+                gap: 0.5rem;
+            }
+
+            .vaga-nome {
+                font-size: 1rem;
+                min-width: 40px;
+            }
+
+            .detalhes-registro {
+                gap: 0.4rem;
+                width: 100%;
+            }
+
+            .data-hora {
+                font-size: 0.8rem;
+                width: 100%;
+            }
+
+            .icone-veiculo {
+                margin-left: 0;
+            }
+
+            .secao-titulo {
+                font-size: 1.1rem;
+            }
+        }
+
+        @media (max-width: 450px) {
+            .container {
+                padding: 1rem;
+                border-radius: 1.5rem;
+            }
+
+            .item-registro {
+                padding: 0.6rem 0.8rem;
+            }
+
+            .data-hora .separador {
+                margin: 0 0.2rem;
+            }
+        }

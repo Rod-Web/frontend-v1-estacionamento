@@ -1,0 +1,109 @@
+    /* ========== SEÇÃO 2: REGISTRO ========== */
+    .secao-registro {
+        background: #ffffff;
+        border-radius: 2rem;
+        padding: 1.8rem 2rem 2rem;
+        box-shadow: 0 12px 30px rgba(0, 20, 30, 0.12);
+        display: none;
+        height: 60vh;
+        /* oculto até selecionar vaga e clicar em próximo */
+    }
+
+    .secao-registro.visivel {
+        display: block;
+    }
+
+    .registro-titulo {
+        font-weight: 600;
+        font-size: 1.5rem;
+        color: #0b1a2b;
+        margin-bottom: 1.6rem;
+        letter-spacing: -0.02em;
+    }
+
+    .registro-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1.2rem 2rem;
+        margin-bottom: 1.8rem;
+    }
+
+    .campo {
+        display: flex;
+        flex-direction: column;
+        gap: 0.3rem;
+    }
+
+    .campo label {
+        font-weight: 500;
+        font-size: 0.9rem;
+        color: #2a4058;
+    }
+
+    .campo input {
+        padding: 0.6rem 1rem;
+        border: 1.5px solid #d8e2ee;
+        border-radius: 12px;
+        font-size: 0.95rem;
+        background: #f9fcff;
+        transition: 0.1s;
+    }
+
+    .campo input:focus {
+        border-color: #1f6bc0;
+        outline: none;
+        background: white;
+    }
+
+    .campo .vaga-fixa {
+        background: #eaf0f7;
+        padding: 0.6rem 1rem;
+        border-radius: 12px;
+        font-weight: 600;
+        color: #0b2b4a;
+        border: 1.5px solid #d0dcec;
+    }
+
+    .acoes-registro {
+        display: flex;
+        align-items: flex-end;
+        justify-content: flex-end;
+        gap: 1.2rem;
+        flex-wrap: wrap;
+        margin-top: 0.5rem;
+    }
+
+    .btn-registrar {
+        background: #1f6bc0;
+        color: white;
+        border: none;
+        padding: 0.7rem 2.8rem;
+        border-radius: 40px;
+        font-weight: 600;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: 0.15s;
+        box-shadow: 0 4px 10px rgba(31, 107, 192, 0.2);
+    }
+
+    .btn-registrar:hover {
+        background: #1558a8;
+        transform: scale(1.02);
+    }
+
+    .btn-voltar {
+        background: transparent;
+        color: #1f3a57;
+        border: 2px solid #cbd8e9;
+        padding: 0.7rem 2.2rem;
+        border-radius: 40px;
+        font-weight: 500;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: 0.15s;
+    }
+
+    .btn-voltar:hover {
+        background: #eef4fb;
+        border-color: #a0b6cf;
+    }

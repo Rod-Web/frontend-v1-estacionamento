@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="https://img.icons8.com/?size=100&id=1xQ4bKs9Ekmx&format=png&color=000000" type="image/x-icon">
+    <title>Estaciona+ - Cadastrar-se</title>
+    <link rel="stylesheet" href="cadastrar.css">
+    <link rel="stylesheet" href="components/config.css">
+    <link rel="stylesheet" href="components/header.css">
+    <link rel="stylesheet" href="components/footer.css">
+</head>
+<body>
+    <header>
+        <img class="logo" src="https://img.icons8.com/?size=100&id=1xQ4bKs9Ekmx&format=png&color=000000" alt="">
+        <nav>
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./vagas.html">Vagas</a></li>
+                <li><a href="./historico.html">Histórico</a></li>
+                <li><a class="auto" href="#">Cadastrar</a></li>
+            </ul>
+        </nav>
+
+    </header>
+    <main>
+        
+        <div class="container">
+            <!-- ===== SEÇÃO 1: TÍTULO ===== -->
+            <section class="secao-titulo">
+                <h1>CADASTRAR</h1>
+                <p class="subtitulo">Preencha os dados abaixo para cadastrar um novo proprietário e veículo</p>
+            </section>
+
+            <!-- ===== SEÇÃO 2: INFORMAÇÕES (cards) ===== -->
+            <section class="secao-informacoes">
+                <h2>INFORMAÇÕES!</h2>
+                <div class="cards-informacoes">
+                    <div class="card-info">
+                        <span class="icone">👤</span>
+                        <div class="label">CADASTRAR</div>
+                        <div class="valor">PROPRIETÁRIO</div>
+                    </div>
+                    <div class="card-info veiculo">
+                        <span class="icone">🚗</span>
+                        <div class="label">CADASTRAR</div>
+                        <div class="valor">VEÍCULO</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== SEÇÃO 3: FORMULÁRIOS ===== -->
+            <section class="secao-formularios">
+                <!-- DADOS PROPRIETÁRIO -->
+                <div class="formulario-bloco proprietario">
+                    <h3>DADOS PROPRIETÁRIO</h3>
+                    <div class="grid-form">
+                        <div class="campo">
+                            <label for="nome">Nome completo</label>
+                            <input type="text" id="nome" placeholder="Digite o nome completo">
+                        </div>
+                        <div class="campo">
+                            <label for="cpf">Cpf</label>
+                            <input type="text" id="cpf" placeholder="000.000.000-00">
+                        </div>
+                        <div class="campo">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="email@exemplo.com">
+                        </div>
+                        <div class="campo">
+                            <label for="endereco">Endereço</label>
+                            <input type="text" id="endereco" placeholder="Rua, número, bairro">
+                        </div>
+                        <div class="campo">
+                            <label for="telefone">Telefone</label>
+                            <input type="text" id="telefone" placeholder="(00) 00000-0000">
+                        </div>
+                        <div class="campo">
+                            <label for="genero">Gênero</label>
+                            <select id="genero">
+                                <option value="">Selecione</option>
+                                <option value="masculino">Masculino</option>
+                                <option value="feminino">Feminino</option>
+                                <option value="nao-informar">Prefiro não informar</option>
+                                <option value="outro">Outro</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DADOS VEÍCULO -->
+                <div class="formulario-bloco veiculo">
+                    <h3>DADOS VEÍCULO</h3>
+                    <div class="grid-form">
+                        <div class="campo">
+                            <label for="placa">Placa</label>
+                            <input type="text" id="placa" placeholder="ABC-1D23">
+                        </div>
+                        <div class="campo">
+                            <label for="modelo">Modelo</label>
+                            <input type="text" id="modelo" placeholder="Ex: Civic, Corolla">
+                        </div>
+                        <div class="campo">
+                            <label for="ano">Ano</label>
+                            <input type="text" id="ano" placeholder="2024">
+                        </div>
+                        <div class="campo">
+                            <label for="cor">Cor</label>
+                            <input type="text" id="cor" placeholder="Ex: Branco, Preto">
+                        </div>
+                        <div class="campo">
+                            <label for="tipo">Tipo</label>
+                            <select id="tipo">
+                                <option value="">Selecione</option>
+                                <option value="carro">Carro</option>
+                                <option value="moto">Moto</option>
+                                <option value="caminhao">Caminhão</option>
+                                <option value="van">Van</option>
+                                <option value="outro">Outro</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== SEÇÃO 4: BOTÃO CADASTRAR ===== -->
+            <section class="secao-acoes">
+                <button class="btn-cadastrar" id="btnCadastrar">
+                    <span>📋</span> CADASTRAR
+                </button>
+            </section>
+        </div>
+
+        <!-- ===== POPUP ===== -->
+        <div class="popup-overlay" id="popupOverlay">
+            <div class="popup-box">
+                <div class="icone-popup">✅</div>
+                <h3>Cadastrado!</h3>
+                <p>Proprietário e veículo cadastrados com sucesso.</p>
+                <button id="popupOk">OK</button>
+            </div>
+        </div>
+
+
+    </main>
+    <footer>
+        <span>@Produzido por ETEC</span>
+    </footer>
+    <script src="cadastrar.js"></script>
+</body>
+</html>

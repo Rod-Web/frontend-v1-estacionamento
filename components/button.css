@@ -1,0 +1,27 @@
+.section-reserve, .section-next {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 30vh;
+}
+
+.section-reserve a button, .section-next a button {
+    height: 10vh;
+    width: 120%;
+    border-radius: 50px;
+    border: none;
+    background-color: #303eb1;
+    color: white;
+    font-size: 2em;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bolder;
+    letter-spacing: 0.07em;
+    transition: all 0.3s;
+}
+
+.section-reserve a button:hover, .section-next a button:hover {
+    transform: scale(0.97);
+    opacity: 0.8;
+    border: solid 0.1px;
+    background: linear-gradient(180deg, #303eb1, #151853);
+}
